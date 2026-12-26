@@ -1,0 +1,17 @@
+<!doctype html><html lang="ru" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; font-src 'self' file:; img-src 'self' file: data:; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>Агент по продажам</title>
+<link rel="stylesheet" href="graphite.css"><link rel="stylesheet" href="agent.css"><link rel="stylesheet" href="picker.css"></head>
+<body><main>
+<div class="eyebrow">ЖК ЭКОС · Разбор сделок</div>
+<h1>Кому позвонить в первую очередь</h1>
+<div id="filter" role="group" aria-label="Группа сделок"></div>
+<div class="workspace">
+<div id="leads" aria-label="Сделки"></div>
+<article hidden>
+<header><h2></h2><a id="open">В CRM ↗</a></header>
+<p id="source"></p><span class="st" data-stage="В работе">В работе</span>
+<h3>Последний контакт</h3><p id="history"></p>
+<h3>Что рекомендует агент</h3><p id="action"></p>
+<div class="assign"><label for="deadline">Следующий контакт</label><select id="deadline"><option>Сегодня</option><option>Завтра</option><option>Через неделю</option></select>
+<button id="task">Поставить задачу</button></div><p role="status" id="status"></p>
+</article></div>
+</main><script src="sample.js"></script><script src="agent.js"></script><script src="picker.js"></script></body></html>

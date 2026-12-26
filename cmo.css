@@ -1,0 +1,198 @@
+.hero .intro strong{white-space:normal}
+.hero .actions{gap:12px clamp(16px,1.9vw,36px)}
+.hero .actions .btn{gap:14px;padding:16px 21px}
+.scope{display:grid;grid-template-columns: .8fr 1.15fr 1.2fr 1fr;border-top:1px solid var(--line);margin-block:0;padding:clamp(26px,3vw,54px) 0;gap:3%}
+.scope div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:8px}
+.scope dd{font-size:clamp(27px,3vw,50px);margin:0;line-height:1.04;letter-spacing:-.05em;white-space:nowrap;font-weight:490}
+.scope dt{color:var(--dim);font-size:clamp(14px,1.14vw,18px);line-height:1.3;letter-spacing:-.02em;max-width:22em}
+#cases .story h3{font-size:clamp(28px,2.52vw,44px);text-wrap:pretty}
+#cases .story h3 em,.storypage h1 em{white-space:normal}
+.period-note{display:block;color:var(--dim);margin:-4px 0 15px}
+.delta .bar{row-gap:5px}
+.delta .bar i{height:8px}
+.delta .bar>div:nth-last-child(2) i{background:#828889}
+.delta .bar>div:last-child i{background:var(--lime)}
+.delta .bar{display:flex;flex-direction:column}
+.delta .bar strong{margin-bottom:4px}
+#decisions .pills{margin:28px 0 36px}
+.decision{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:7%;min-height:320px}
+.decision h3,.phase h3{margin:14px 0 20px;font-size:clamp(28px,2.7vw,46px)}
+.decision .try{color:var(--lime);margin-top:16px}
+.decision figure{background:linear-gradient(130deg,#1b1e20,#131516);padding:clamp(22px,3vw,50px);border:1px solid var(--line);border-radius:20px}
+.decision h4{margin-bottom:32px}
+.decision .bar i{height:13px;border-radius:4px}
+#crm h2{max-width:18em}
+.question{font-size:clamp(21px,1.8vw,32px);letter-spacing:-.03em;margin:28px 0 8px}
+#plan>p{margin:18px 0 28px;max-width:42em}
+#plan{position:relative;isolation:isolate}
+.rail{display:flex;position:sticky;top:0;background:var(--bg);z-index:2;padding:27px 0 18px}
+.rail a{width:33.333%;position:relative;display:grid;gap:4px;text-align:center;padding:20px 4px 0;color:var(--dim)}
+.rail a:before{content:'';position:absolute;top:-5px;left:calc(50% - 6px);width:12px;height:12px;border-radius:50%;background:#697170;box-shadow:0 0 0 6px var(--bg)}
+.rail:before,.rail:after{content:'';position:absolute;left:16.667%;right:16.667%;top:27px;height:2px;background:#333636;z-index:-1}
+.rail:after{background:var(--lime);transform-origin:left;transform:scaleX(var(--progress,0))}
+.rail b{font-size:clamp(18px,1.65vw,27px);font-weight:500;line-height:1.2;letter-spacing:-.03em}
+.rail [aria-current]{color:var(--hot)}
+@media (hover: hover) and (pointer: fine) { .rail a:hover{color:var(--hot)} }
+.rail [aria-current]:before{background:var(--hot);box-shadow:0 0 0 5px var(--bg),0 0 0 6px #caff3870}
+.phase{display:grid;grid-template-columns:40% 1fr;align-items:center;gap:8%;padding:clamp(42px,5vw,95px) 0;scroll-margin-top:114px}
+.phase+.phase{border-top:1px solid var(--line)}
+.phase small,.deliver strong{color:var(--lime);font-weight:500}
+.phase .deliver{margin-top:22px;color:var(--fg)}
+.deliver strong{display:block;font-size:.88em;margin-bottom:4px}
+.etch{width:100%;height:auto;color:var(--lime);stroke:#848c91;stroke-width:1;opacity:.63;transition:opacity .5s}
+.etch .active{stroke:currentColor;stroke-width:2}
+.current .etch{opacity:1}
+@media(prefers-reduced-motion:no-preference){
+ .current .etch .active{animation:trace .95s ease-out both}
+ @keyframes trace{from{stroke-dasharray:0 920}to{stroke-dasharray:920 920}}
+ .current .etch g{animation:lift .72s cubic-bezier(.2,.7,.25,1) both}
+ @keyframes lift{from{transform:translateY(12px)}to{transform:translateY(0)}}
+}
+#plan{padding-bottom:0}
+@media(max-width:1150px){
+ .hero .actions{max-width:48%}
+ .hero .actions .btn{padding:14px 17px}
+ .hero .actions .try{font-size:15px}
+ #cases .heading{flex-wrap:wrap}
+ #decisions .pills button,#cases .pills button{padding-inline:15px}
+}
+@media(max-width:940px){
+ #decisions .pills{display:grid;grid-template-columns:1fr 1fr;max-width:none;width:100%;border-radius:23px}
+ .scope{grid-template-columns:repeat(2,1fr);gap:22px}
+ .decision{gap:4%;grid-template-columns:1fr 1fr}
+ .decision .bar{font-size:14px}
+}
+@media(max-width:740px){
+ .hero .actions{max-width:none;gap:8px 14px}
+ .hero .actions .btn{padding:14px 17px}
+ .hero .try svg{display:block}
+ .hero .actions .try{font-size:14px}
+ .scope{gap:20px 12px}
+ .scope dt{font-size:13px}
+ .scope dd{font-size:clamp(20px,5.9vw,32px)}
+ .scope div{gap:6px}
+ #cases .pills button,#decisions .pills button{font-size:clamp(12px,3.35vw,15px);padding:12px 4px;white-space:normal}
+ #cases .pills{padding:3px;gap:0}
+ #cases .story h3{font-size:clamp(24px,6.45vw,32px)}
+ #decisions .pills{margin:22px 0}
+ .decision,.phase{grid-template-columns:100%;gap:16px}
+ .decision h3,.phase h3{font-size:25px;margin:9px 0 13px}
+ .decision h4{margin-bottom:18px}
+ .decision figure{padding:20px}
+ .rail{padding-bottom:12px}
+ .rail b{font-size:clamp(13px,3.7vw,19px)}
+ .rail a{font-size:clamp(11px,3vw,14px);padding-inline:0}
+ .phase{padding:24px 0 36px;scroll-margin-top:92px}
+ .etch{max-width:290px;justify-self:center}
+ .phase small{display:none}
+ .question{margin-top:18px}
+}
+@media(max-width:380px){#cases .pills button{font-size:11.5px;padding-inline:2px}#cases .pills button:last-child{flex:1.15}}
+
+.logo.garage {width:min(36%,185px);bottom:7%;left:6%}
+.tile:has(.garage)::after {content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#06090ae6)}
+.photo:has(.garage)::after,.tile:has(.garage)::after {inset:0;background:radial-gradient(ellipse 66% 40% at 20% 94%,#040709fa 15%,#040709bf 48%,transparent 100%)}
+.photo:has(.rent)::after {
+  background: linear-gradient(0deg,rgba(5,7,8,.75),rgba(5,7,8,.51) 11%,rgba(5,7,8,.2) 25%,rgba(5,7,8,.045) 39%,transparent 55%);
+}
+
+.contact-actions .btn {
+  width: 17em;
+  min-height: 3.4em;
+  padding: .8em 1.4em;
+  font-size: clamp(16px,1.18vw,20px);
+  justify-content: space-between;
+  gap: .6em;
+}
+.contact-actions .btn svg {width:1.25em;height:1.25em;flex:none}
+@media (max-width: 640px) {
+  .contact-actions {flex-direction:column;align-items:stretch}
+  .contact-actions .btn {width:100%}
+  .contact-actions .phone {align-self:center}
+}
+.etch.volume {opacity:.85}
+.current .etch.volume {opacity:1}
+
+.project-logo {display:flex;align-items:center;padding-block:14px;margin-bottom:-14px}
+.project-logo img {display:block;width:100%}
+.project-logo svg {position:absolute;left:calc(100% + 8px);width:18px;height:18px;color:white;opacity:0;transition:opacity .2s}
+.project-logo:is(:focus-visible) svg {opacity:1}
+@media (hover: hover) and (pointer: fine) { .project-logo:hover svg {opacity:1} }
+.project-site {margin-top:12px;color:var(--lime)}
+.scope dt {text-wrap:balance}
+.scope dd a:focus-visible {color:var(--lime)}
+@media (hover: hover) and (pointer: fine) { .scope dd a:hover{color:var(--lime)} }
+.market-names {display:block;font-size:.85em;color:var(--dim);line-height:1.35;text-wrap:pretty}
+
+/* Mobile controls share the contact button dimensions. */
+@media(max-width:740px){
+  main {--action-height:55px}
+  main .actions,main .discuss,main .contact-actions {
+    display:grid;grid-template-columns:minmax(0,1fr);gap:12px;width:100%;align-items:stretch
+  }
+  main .hero .actions,main #cases .actions {gap:12px}
+  main .actions .btn,main .actions .try,main .discuss a,main .contact-actions .btn {margin:0}
+  main .contact-actions .btn,main .btn,main .actions .btn,main .actions .try,main .discuss .try,
+  main .decision .try,main .project-site,main .hero .actions .btn,main .hero .actions .try,
+  main #cases .actions .btn,main #cases .actions .try {
+    width:100%;max-width:none;min-height:var(--action-height);padding:12px clamp(16px,5.4vw,23px);
+    justify-content:space-between;font-size:16px;line-height:1.35;gap:9px;letter-spacing:-.018em
+  }
+  main .actions .try,main .decision .try,main .project-site,main .discuss .try {
+    border:1px solid #ffffff36;border-radius:32px;background:#ffffff06
+  }
+  main .contact-actions .phone {justify-self:center}
+  main .btn svg,main .try svg {width:20px;height:20px;flex:none}
+  main .toc a,main .next a {min-height:44px;display:flex;align-items:center}
+  main .scope dt,main .viewer-bar small,main .choose small {font-size:13px;line-height:1.4}
+  main .rail a {font-size:clamp(12px,3.55vw,15px)}
+  main .rail b {font-size:clamp(14px,4vw,18px)}
+  main .viewer-bar .expand {min-height:44px;font-size:14px}
+  main #crm .choose {font-size:16px;min-height:55px}
+  main #crm .pills button,main #decisions .pills button,main #cases .pills button {
+    min-height:48px;height:100%;font-size:clamp(14px,3.65vw,16px);line-height:1.2;padding:8px 4px
+  }
+  main #decisions .pills,main #crm .pills {grid-auto-rows:1fr}
+  main #cases .pills {display:grid;grid-template-columns:1fr 1fr 1.15fr;width:100%;max-width:none}
+  main #decisions .pills {gap:5px}
+  main .graph .switch,main #cases .graph .switch {gap:8px}
+  main .graph .switch button,main #cases .graph .switch button {
+    min-height:46px;font-size:14px;line-height:1.25;flex:1 0 auto;padding:8px 10px
+  }
+  main .graph .switch:has(button:nth-child(5)) button,
+  main #cases .graph .switch:has(button:nth-child(5)) button {flex-basis:28%;padding-inline:3px}
+  main .graph .switch {padding-bottom:18px;margin-bottom:20px}
+  main .graph {padding:clamp(15px,4.7vw,22px)}
+  main .scope dt {font-size:14px}
+  main .tags span {font-size:13px}
+}
+@media(min-width:520px) and (max-width:740px){
+
+  main .graph .switch:has(button:nth-child(5)) button,
+  main #cases .graph .switch:has(button:nth-child(5)) button {flex-basis:auto;padding-inline:6px}
+}
+
+@media(min-width:600px) and (max-width:740px){
+  main #cases .actions,main .contact-actions {grid-template-columns:repeat(2,minmax(0,1fr))}
+  main .contact-actions .phone {grid-column:1/-1}
+}
+@media(min-width:680px) and (max-width:740px){
+  main .hero .actions,main .discuss {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:350px){
+  main .chapter .btn {padding-inline:11px;gap:4px}
+}
+
+/* Единый размер действий вне шапки на десктопе */
+@media (min-width:741px) {
+  main .btn, main .actions .btn, main .hero .actions .btn,
+  main .actions .try, main .discuss .try,
+  main .hero .actions .try, main .contact-actions .btn {
+    font-size:clamp(16px,1.18vw,20px);
+    min-height:max(56px,3.4em);
+    padding-block:.8em;
+    line-height:1.4;
+  }
+  main .btn svg, main .try svg {width:1.25em;height:1.25em;flex:none}
+  main .graph .switch button, main .viewer-bar .expand, main .pills button {min-height:44px}
+}

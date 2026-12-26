@@ -1,0 +1,70 @@
+*{box-sizing:border-box}
+body{margin:0;background:#101613;color:#ebeee9;font:15px/1.5 system-ui,-apple-system,sans-serif}
+main{max-width:1450px;margin:auto;padding:36px 28px 80px}
+h1{font-size:32px;line-height:1.2;margin:8px 0 14px}
+h2{font-size:23px;margin:38px 0 14px}
+h3{font-size:18px;margin:25px 0 10px}
+.muted,small{color:#a7b3aa}
+small{display:block;font-size:12px;overflow-wrap:anywhere;margin-top:5px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0}
+.kpi{padding:18px 22px;background:#1b251e;border:1px solid #334239;border-radius:16px}
+.kpi strong{display:block;font-size:32px;color:#8bdbb3}
+.table-wrap{overflow:auto;border:1px solid #344038;border-radius:14px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{padding:12px 14px;text-align:left;border-bottom:1px solid #2d3831;vertical-align:top}
+th{background:#1d2921;color:#c1d1c5;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tfoot td{font-weight:700;background:#203528}
+a{color:#9fe0bd}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.note{border-left:3px solid #cba962;background:#29281e;padding:13px 18px;margin:18px 0;color:#e0d7be}
+.new{font-size:11px;background:#31543f;color:#c1f3d4;border-radius:5px;padding:3px 6px;margin-left:6px;white-space:nowrap}
+.client{min-width:220px}
+.summary{min-width:330px}
+.tag{white-space:nowrap}
+.bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:20px 0}
+button,.button{font:inherit;border:1px solid #54725f;background:#254331;color:#e6f4ea;padding:10px 16px;border-radius:9px;cursor:pointer;text-decoration:none}
+@media (hover: hover) and (pointer: fine) { button:hover, .button:hover{background:#355d44} }
+details{margin:12px 0;border:1px solid #344038;padding:14px;border-radius:12px}
+summary{cursor:pointer;font-weight:600}
+.four{display:flex;flex-wrap:wrap;gap:12px}
+.pill{padding:10px 15px;border:1px solid #3c5042;border-radius:10px;background:#1d2921}
+textarea{width:100%;min-height:320px;background:#1b251e;color:#eee;border:1px solid #789682;padding:15px}
+#copy-status{font-size:13px;color:#bbd7c6}
+@media(max-width:750px){main{padding:20px 14px}
+h1{font-size:26px}
+.kpis{grid-template-columns:1fr 1fr}
+.kpi{padding:14px}
+.kpi strong{font-size:28px}
+td,th{padding:10px}
+.table-wrap{border-radius:8px}
+}
+@media print{body{background:white;color:#111}
+main{max-width:none;padding:0}
+.bar,details{display:none}
+.table-wrap{overflow:visible}
+th,td{border-color:#ccc}
+a,small,.muted{color:#333}
+.kpi,.note,.pill{background:#eee;color:#111}
+.kpi strong{color:#163d28}
+h2{break-after:avoid}
+}
+#bloggers{border-collapse:separate;border-spacing:0;width:max-content;min-width:0;table-layout:auto}
+#bloggers th{white-space:nowrap;text-align:right}
+#bloggers th:first-child,#bloggers td:first-child{position:sticky;left:0;z-index:2;width:auto;min-width:0;max-width:none;background:#18231c;box-shadow:2px 0 0 #344038;white-space:nowrap;overflow-wrap:normal}
+#bloggers th:first-child{z-index:3;background:#1d2921;text-align:left}
+#bloggers tfoot td:first-child{background:#203528}
+#bloggers .new{display:table;margin:5px 0 0}
+.summary-scroll{width:max-content;max-width:100%}
+.summary-scroll:focus-visible{outline:2px solid #8bdbb3;outline-offset:3px}
+@media print{#bloggers{width:100%;min-width:0;table-layout:auto}
+#bloggers th:first-child,#bloggers td:first-child{position:static;background:#eee;color:#111;box-shadow:none}
+}
+#bloggers{font-size:13px;line-height:1.3}
+#bloggers td{padding:5px 9px;vertical-align:middle}
+#bloggers th{padding:8px 9px;font-size:12px;line-height:1.25;vertical-align:middle}
+#bloggers .new{font-size:9px;line-height:1.2;padding:1px 4px;margin:2px 0 0}
+#bloggers th:nth-child(7),#bloggers th:nth-child(8){background:#e0c15a;color:#24200e}
+#bloggers tbody td:nth-child(7),#bloggers tbody td:nth-child(8){background:#302b17;color:#f3d97f;border-bottom-color:#514829;font-weight:600}
+#bloggers tfoot td:nth-child(7),#bloggers tfoot td:nth-child(8){background:#66551f;color:#fff0ae}
+#bloggers .header-source{font-size:10px;font-weight:400;color:#a7b3aa}

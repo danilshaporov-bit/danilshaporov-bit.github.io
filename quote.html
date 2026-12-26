@@ -1,0 +1,469 @@
+<!doctype html><html lang="ru" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; font-src 'self' file:; img-src 'self' file: data:; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>Редактор КП · СтройРент</title><link rel="stylesheet" href="editor.css"><link rel="stylesheet" href="quote.css"><link rel="stylesheet" href="picker.css"></head><body>
+<div class="sc-host" data-sc-name="КП СтройРент"><header data-dc-tpl="16" class="s-1rkwrlg">
+  <div data-dc-tpl="17" class="s-12eqg35">
+    <a data-dc-tpl="18" href="#" title="В начало редактора" class="s-t9pzr4"><img data-dc-tpl="19" src="rent.svg" alt="СтройРент" class="s-5yt6uc"></a>
+    
+    
+      <nav data-dc-tpl="21" aria-label="Разделы" class="s-1m2y8f6">
+        
+          <button data-dc-tpl="23" type="button" class="kp-tab s-4v6tkk"><span class="sc-interp">Мои КП</span><span data-dc-tpl="26" class="s-1hzhfi5"><span class="sc-interp"></span></span></button>
+        
+          <button data-dc-tpl="23" type="button" class="kp-tab s-zduz81"><span class="sc-interp">Коммерческое предложение</span><span data-dc-tpl="26" class="s-1hzhfi5"><span class="sc-interp">· 3</span></span></button>
+        
+      </nav>
+      <div data-dc-tpl="27" class="s-1vrktkn">
+        
+        
+          <span data-dc-tpl="32" class="s-ojjtpm"><span class="sc-interp">Менеджер 1</span></span>
+        
+        <button data-dc-tpl="33" type="button" class="kp-o kp-p s-nnaqba">Сбросить</button>
+      </div>
+    
+  </div></header><main data-dc-tpl="34" data-screen-label="КП — интерфейс менеджера" class="s-1sw0yl4">
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+    <div data-dc-tpl="161" class="s-1n5tp7l">
+      <div data-dc-tpl="162" class="s-1vy2925">
+
+        
+        <section data-dc-tpl="163" aria-label="Компания клиента" class="s-1tukuim">
+          <button data-dc-tpl="164" type="button" class="kp-fold s-1mahzwo" aria-expanded="true">
+            <span data-dc-tpl="165" class="s-swu5i9">1</span>
+            <span data-dc-tpl="166" class="s-1jyw653">
+              <span data-dc-tpl="167" class="s-1tvxu41">Компания клиента</span>
+              
+            </span>
+            <svg data-dc-tpl="170" class="kp-chev s-td8vpj" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path data-dc-tpl="171" d="M8.12 9.29L12 13.17l3.88-3.88a.996.996 0 1 1 1.41 1.41l-4.59 4.59a.996.996 0 0 1-1.41 0L6.7 10.7a.996.996 0 0 1 0-1.41c.39-.38 1.03-.39 1.42 0z"></path></svg>
+          </button>
+          
+            <div data-dc-tpl="173" class="s-1x9s1ze">
+              <label data-dc-tpl="174" class="s-1k3r363"><span data-dc-tpl="175" class="s-gq4ofr">ИНН</span><input data-dc-tpl="176" class="kp-in" inputmode="numeric" placeholder="10 или 12 цифр" value=""></label>
+              <label data-dc-tpl="177" class="s-1k3r363"><span data-dc-tpl="178" class="s-gq4ofr">Название компании</span><input data-dc-tpl="179" class="kp-in" placeholder="Название организации" value="ООО «Пример Строй»"></label>
+              
+            </div>
+          
+        </section>
+
+        
+        <section data-dc-tpl="182" aria-label="Приветствие" class="s-1tukuim">
+          <button data-dc-tpl="183" type="button" class="kp-fold s-1mahzwo" aria-expanded="true">
+            <span data-dc-tpl="184" class="s-swu5i9">2</span>
+            <span data-dc-tpl="185" class="s-1jyw653">
+              <span data-dc-tpl="186" class="s-1tvxu41">Приветствие</span>
+              
+            </span>
+            <svg data-dc-tpl="189" class="kp-chev s-td8vpj" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path data-dc-tpl="190" d="M8.12 9.29L12 13.17l3.88-3.88a.996.996 0 1 1 1.41 1.41l-4.59 4.59a.996.996 0 0 1-1.41 0L6.7 10.7a.996.996 0 0 1 0-1.41c.39-.38 1.03-.39 1.42 0z"></path></svg>
+          </button>
+          
+            
+            <textarea data-dc-tpl="192" class="kp-in s-zxbix6" rows="6" aria-label="Приветствие: обращение и текст">Добрый день!
+Направляем коммерческое предложение на аренду строительного оборудования. Всё оборудование проходит регламентное обслуживание перед выдачей и передаётся с полным пакетом документов. Доставка на объект по Санкт-Петербургу и Ленинградской области — от 2 часов.</textarea>
+            <p data-dc-tpl="193" class="s-z6oshr">Первая строка — обращение (в КП — жирным), дальше — текст. Абзац — с новой строки.</p>
+          
+        </section>
+
+        
+        <section data-dc-tpl="194" aria-label="Оборудование" class="s-1tukuim">
+          <button data-dc-tpl="195" type="button" class="kp-fold s-1mahzwo" aria-expanded="true">
+            <span data-dc-tpl="196" class="s-swu5i9">3</span>
+            <span data-dc-tpl="197" class="s-1jyw653">
+              <span data-dc-tpl="198" class="s-1tvxu41">Оборудование</span>
+              
+            </span>
+            <span data-dc-tpl="202" class="s-1uwvhtl"><span class="sc-interp">3 позиции</span></span>
+            <svg data-dc-tpl="203" class="kp-chev s-td8vpj" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path data-dc-tpl="204" d="M8.12 9.29L12 13.17l3.88-3.88a.996.996 0 1 1 1.41 1.41l-4.59 4.59a.996.996 0 0 1-1.41 0L6.7 10.7a.996.996 0 0 1 0-1.41c.39-.38 1.03-.39 1.42 0z"></path></svg>
+          </button>
+          
+            <label data-dc-tpl="206" class="s-ahzngn">
+              <svg data-dc-tpl="207" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--ink-500)" stroke-width="2" stroke-linecap="round" class="s-n99buo"><circle data-dc-tpl="208" cx="11" cy="11" r="7"></circle><path data-dc-tpl="209" d="M20 20l-4.2-4.2"></path></svg>
+              <input data-dc-tpl="210" type="search" class="kp-in kp-q s-4luwx6" placeholder="Найти оборудование: название, модель или марка" aria-label="Поиск оборудования по каталогу" value="виброплита">
+              
+                <button data-dc-tpl="212" type="button" class="kp-x s-wonela" aria-label="Очистить поиск" title="Очистить поиск"><svg data-dc-tpl="213" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path data-dc-tpl="214" d="M18.3 5.71a.996.996 0 0 0-1.41 0L12 10.59 7.11 5.7A.996.996 0 1 0 5.7 7.11L10.59 12 5.7 16.89a.996.996 0 1 0 1.41 1.41L12 13.41l4.89 4.89a.996.996 0 1 0 1.41-1.41L13.41 12l4.89-4.89c.38-.38.38-1.02 0-1.4z"></path></svg></button>
+              
+            </label>
+            
+            
+              <p data-dc-tpl="216" class="s-p8izsd"><span class="sc-interp">39 позиций · цены без учёта НДС</span></p>
+              <div data-dc-tpl="217" class="kp-scroll s-1p9jgqc">
+                
+                  <div data-dc-tpl="219" class="s-xeuq2y">
+                    <span data-dc-tpl="220" class="s-161emye"></span>
+                    <span data-dc-tpl="221" class="s-9wewnj">
+                      <span data-dc-tpl="222" title="Виброплита STARK DUR-600D реверсивная, 510 кг, дизельная" class="s-pthxbq"><span class="sc-interp">Виброплита STARK DUR-⁠600D реверсивная, 510 кг, дизельная</span></span>
+                      
+                    </span>
+                    
+                      <span data-dc-tpl="227" class="s-r0bwp">
+                        <span data-dc-tpl="228" class="s-huo6yw"><span class="sc-interp">4 900 ₽</span> <span data-dc-tpl="229" class="s-1ijf7rs"><span class="sc-interp">/сутки</span></span></span>
+                        <span data-dc-tpl="230" class="s-113j7rr"><span class="sc-interp">от 3 430 ₽ при 30+ сут</span></span>
+                      </span>
+                    
+                    <button data-dc-tpl="231" type="button" class="kp-r s-1aapbeu" title="Добавить ещё одну штуку" aria-label="Добавить ещё одну штуку">
+                      <svg data-dc-tpl="232" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="s-1y5p3f0"><path data-dc-tpl="233" d="M18 13h-5v5c0 .55-.45 1-1 1s-1-.45-1-1v-5H6c-.55 0-1-.45-1-1s.45-1 1-1h5V6c0-.55.45-1 1-1s1 .45 1 1v5h5c.55 0 1 .45 1 1s-.45 1-1 1z"></path></svg><span class="sc-interp">В смете · 1</span>
+                    </button>
+                  </div>
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                  
+                
+                
+                
+              </div>
+            
+
+            <div data-dc-tpl="240" class="s-y1nyf7">
+              <span data-dc-tpl="241">Срок аренды для новых позиций</span>
+              <input data-dc-tpl="242" type="number" min="1" max="365" class="kp-in kp-num" aria-label="Срок аренды по умолчанию, суток" value="7">
+              <span data-dc-tpl="243">сут</span>
+              
+            </div>
+            
+            
+
+            
+              <div data-dc-tpl="253" class="s-95cgl9">
+                
+                <div data-dc-tpl="254" class="s-5n0lrk">
+                  <span data-dc-tpl="255" class="s-lq2di7"></span>
+                  <div data-dc-tpl="256" class="s-f77hpy">
+                <div data-dc-tpl="257" class="s-5n0lrk">
+                  <span data-dc-tpl="258" class="s-1q4qvsz"><span class="sc-interp">Виброплита STARK DUR-⁠600D реверсивная, 510 кг, дизельная</span></span>
+                  
+                  <button data-dc-tpl="261" type="button" class="kp-x s-1t3mspo" aria-label="Убрать из сметы" title="Убрать из сметы"><svg data-dc-tpl="262" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path data-dc-tpl="263" d="M18.3 5.71a.996.996 0 0 0-1.41 0L12 10.59 7.11 5.7A.996.996 0 1 0 5.7 7.11L10.59 12 5.7 16.89a.996.996 0 1 0 1.41 1.41L12 13.41l4.89 4.89a.996.996 0 1 0 1.41-1.41L13.41 12l4.89-4.89c.38-.38.38-1.02 0-1.4z"></path></svg></button>
+                </div>
+                <div data-dc-tpl="264" class="s-18n3bpd">
+                  <span data-dc-tpl="265" class="s-gwd7m7"><button data-dc-tpl="266" type="button" class="kp-step s-rdyclh" aria-label="Меньше">−</button><input data-dc-tpl="267" type="number" min="1" class="kp-in kp-num s-1o6q1ce" aria-label="Количество" value="1"><button data-dc-tpl="268" type="button" class="kp-step s-6tmhku" aria-label="Больше">+</button></span>
+                  <span data-dc-tpl="269">шт</span>
+                  
+                    <input data-dc-tpl="271" type="number" min="1" max="365" class="kp-in kp-num s-grf17i" aria-label="Срок, суток" value="7"><span data-dc-tpl="272">сут</span>
+                  
+                  
+                  
+                    <span data-dc-tpl="277" title="Скидка по сроку, как на сайте: −15% от 14 сут, −30% от 30 сут" class="s-1upm7hv">скидка<input data-dc-tpl="278" type="number" min="0" max="90" class="kp-in kp-num s-17p69mg" aria-label="Скидка, %" value="0">%</span>
+                    
+                  
+                  <span data-dc-tpl="281" class="s-1t5cc4w"><span class="sc-interp">34 300 ₽</span></span>
+                </div>
+                <p data-dc-tpl="282" class="s-wwmytc"><span class="sc-interp">4 900 ₽/сутки · −15% — от 14 сут</span></p>
+                  </div>
+                </div>
+              </div>
+            
+              
+            
+              
+            
+
+            
+            <div data-dc-tpl="283" class="s-1ob51al">
+              <p data-dc-tpl="284" class="s-togi5i">Услуги</p>
+              
+                <div data-dc-tpl="286" class="s-wzgxbv">
+                  <div data-dc-tpl="287" class="s-j66r9p">
+                    <span data-dc-tpl="288" class="kp-cbw"><input data-dc-tpl="289" type="checkbox" aria-label="Включить: Доставка и вывоз оборудования" checked><span data-dc-tpl="290" class="kp-cbx"><svg data-dc-tpl="291" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path data-dc-tpl="292" d="M5 12.5l4.2 4.2L19 7"></path></svg></span></span>
+                    
+                      <span data-dc-tpl="294" class="s-5b3s38"><span class="sc-interp">Доставка и вывоз оборудования</span></span>
+                    
+                    
+                  </div>
+                  
+                    <div data-dc-tpl="301" class="s-siwlzw">
+                      <input data-dc-tpl="302" class="kp-in s-z38vwi" placeholder="Адрес доставки, рейсы, время" aria-label="Комментарий к услуге" value="">
+                      <label data-dc-tpl="303" class="s-145wq55">
+                        <input data-dc-tpl="304" class="kp-in s-qunix2" inputmode="numeric" placeholder="по запросу" aria-label="Стоимость услуги без НДС, ₽" value="">
+                        <span data-dc-tpl="305" class="s-u3kqjs">₽</span>
+                      </label>
+                    </div>
+                    <p data-dc-tpl="306" class="s-1gdvqx5"><span class="sc-interp">Без суммы — в КП «по запросу», в итог не входит</span></p>
+                  
+                </div>
+              
+                
+              
+                
+              
+              <button data-dc-tpl="307" type="button" class="kp-o s-svb0o"><svg data-dc-tpl="308" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path data-dc-tpl="309" d="M18 13h-5v5c0 .55-.45 1-1 1s-1-.45-1-1v-5H6c-.55 0-1-.45-1-1s.45-1 1-1h5V6c0-.55.45-1 1-1s1 .45 1 1v5h5c.55 0 1 .45 1 1s-.45 1-1 1z"></path></svg>Другая услуга</button>
+            </div>
+
+            
+            <div data-dc-tpl="310" class="s-wj0tqm">
+              <div data-dc-tpl="311" class="s-oiy4h5">
+                <div data-dc-tpl="312" class="s-10381c9"><span data-dc-tpl="313">Оборудование</span><span data-dc-tpl="314" class="s-1t0p2ig"><span class="sc-interp">226 800 ₽</span></span></div>
+                <div data-dc-tpl="315" class="s-10381c9"><span data-dc-tpl="316">Услуги</span><span data-dc-tpl="317" class="s-1t0p2ig"><span class="sc-interp">0 ₽ + по запросу</span></span></div>
+                
+              </div>
+              <div data-dc-tpl="322" class="s-dvj10w">
+                <span data-dc-tpl="323" class="s-1tvxu41">Итого</span>
+                <span data-dc-tpl="324" class="s-8wm14g"><span class="sc-interp">226 800 ₽</span></span>
+              </div>
+              <div data-dc-tpl="325" class="s-1bcej5l">
+                
+                <span data-dc-tpl="328" class="s-ev31as">
+                  <select data-dc-tpl="329" class="kp-nds s-1qqg345" aria-label="НДС в ценах">
+                    <option data-dc-tpl="330" value="0" selected>Без учёта НДС</option>
+                    <option data-dc-tpl="331" value="5">НДС 5%</option>
+                    <option data-dc-tpl="332" value="22">НДС 22%</option>
+                  </select>
+                  <svg data-dc-tpl="333" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1D2C4F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="s-10y4dhm"><path data-dc-tpl="334" d="M6 9l6 6 6-6"></path></svg>
+                </span>
+              </div>
+              
+                <button data-dc-tpl="336" type="button" class="kp-o kp-p s-126iikn">Очистить смету</button>
+              
+            </div>
+          
+        </section>
+
+        
+        <section data-dc-tpl="337" aria-label="Комментарий менеджера" class="s-1tukuim">
+          <button data-dc-tpl="338" type="button" class="kp-fold s-1mahzwo" aria-expanded="true">
+            <span data-dc-tpl="339" class="s-swu5i9">4</span>
+            <span data-dc-tpl="340" class="s-1jyw653">
+              <span data-dc-tpl="341" class="s-1tvxu41">Комментарий менеджера</span>
+              
+            </span>
+            <svg data-dc-tpl="344" class="kp-chev s-td8vpj" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path data-dc-tpl="345" d="M8.12 9.29L12 13.17l3.88-3.88a.996.996 0 1 1 1.41 1.41l-4.59 4.59a.996.996 0 0 1-1.41 0L6.7 10.7a.996.996 0 0 1 0-1.41c.39-.38 1.03-.39 1.42 0z"></path></svg>
+          </button>
+          
+            <textarea data-dc-tpl="347" class="kp-in s-wr4qia" rows="4" aria-label="Комментарий менеджера" placeholder="Договорённости по этому КП: сроки, доставка, особые условия"></textarea>
+            <p data-dc-tpl="348" class="s-z6oshr">Идёт в КП после итога. Пусто — блока в КП нет.</p>
+          
+        </section>
+
+        
+        <section data-dc-tpl="349" aria-label="Подпись" class="s-1tukuim">
+          <button data-dc-tpl="350" type="button" class="kp-fold s-1mahzwo" aria-expanded="true">
+            <span data-dc-tpl="351" class="s-swu5i9">5</span>
+            <span data-dc-tpl="352" class="s-1jyw653">
+              <span data-dc-tpl="353" class="s-1tvxu41">Подпись</span>
+              
+            </span>
+            <svg data-dc-tpl="356" class="kp-chev s-td8vpj" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path data-dc-tpl="357" d="M8.12 9.29L12 13.17l3.88-3.88a.996.996 0 1 1 1.41 1.41l-4.59 4.59a.996.996 0 0 1-1.41 0L6.7 10.7a.996.996 0 0 1 0-1.41c.39-.38 1.03-.39 1.42 0z"></path></svg>
+          </button>
+          
+            <div data-dc-tpl="359" role="radiogroup" aria-label="Шаблон подписи" class="s-b2ppb7">
+              
+                <button data-dc-tpl="361" type="button" role="radio" aria-checked="false" class="kp-seg s-1bwcc7e"><span class="sc-interp">Руководитель продаж</span></button>
+              
+                <button data-dc-tpl="361" type="button" role="radio" aria-checked="true" class="kp-seg on s-1bwcc7e"><span class="sc-interp">Менеджер 1</span></button>
+              
+                <button data-dc-tpl="361" type="button" role="radio" aria-checked="false" class="kp-seg s-1bwcc7e"><span class="sc-interp">Менеджер 2</span></button>
+              
+                <button data-dc-tpl="361" type="button" role="radio" aria-checked="false" class="kp-seg s-1bwcc7e"><span class="sc-interp">Менеджер 3</span></button>
+              
+            </div>
+            <div data-dc-tpl="362" class="s-d5fgm4">
+              <p data-dc-tpl="363" class="s-3l1dgu"><span class="sc-interp">Менеджер 1</span></p>
+              <p data-dc-tpl="364" class="s-h59l4e"><span class="sc-interp">Менеджер по аренде, ООО «СтройРент»</span></p>
+              
+            </div>
+            <button data-dc-tpl="366" type="button" class="kp-o kp-p s-wq12nt"><span class="sc-interp">Изменить шаблон</span></button>
+            
+          
+        </section>
+
+        
+        <section data-dc-tpl="382" aria-label="Наши реквизиты" class="s-1tukuim">
+          <button data-dc-tpl="383" type="button" class="kp-fold s-1mahzwo" aria-expanded="false">
+            <span data-dc-tpl="384" class="s-swu5i9">6</span>
+            <span data-dc-tpl="385" class="s-1jyw653">
+              <span data-dc-tpl="386" class="s-1tvxu41">Наши реквизиты</span>
+              <span data-dc-tpl="388" class="s-dwlr6j">ООО «СтройРент»</span>
+            </span>
+            <svg data-dc-tpl="389" class="kp-chev s-dcrzso" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path data-dc-tpl="390" d="M8.12 9.29L12 13.17l3.88-3.88a.996.996 0 1 1 1.41 1.41l-4.59 4.59a.996.996 0 0 1-1.41 0L6.7 10.7a.996.996 0 0 1 0-1.41c.39-.38 1.03-.39 1.42 0z"></path></svg>
+          </button>
+          
+        <p>ООО «СтройРент» · Демонстрационный документ</p></section>
+      </div>
+
+      
+      <div data-dc-tpl="398" class="s-d6axis">
+        <div data-dc-tpl="399" class="s-ebynqc">
+          <h2 data-dc-tpl="400" class="s-1x8s6fc">Предпросмотр</h2>
+          <label data-dc-tpl="401" class="s-1y3n9oz">
+            <span data-dc-tpl="402" class="kp-cbw"><input data-dc-tpl="403" type="checkbox" checked><span data-dc-tpl="404" class="kp-cbx"><svg data-dc-tpl="405" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path data-dc-tpl="406" d="M5 12.5l4.2 4.2L19 7"></path></svg></span></span>Миниатюры оборудования
+          </label>
+        </div>
+        <div data-dc-tpl="407" id="kp-pv-wrap" class="kp-scroll s-5giuyy">
+          <div data-dc-tpl="408" class="kp-sheet s-ppd33">
+            <div data-dc-tpl="409" class="s-n4vwhe">
+              <img data-dc-tpl="410" src="logo-dark.svg" alt="СтройРент" class="s-124iwu0">
+              <div data-dc-tpl="411" class="s-19bne5f">
+                <p data-dc-tpl="412" class="s-11w0b5d">Коммерческое предложение № <span class="sc-interp">КП-⁠281026-⁠001</span></p>
+                <p data-dc-tpl="413" class="s-1enwovb">от <span class="sc-interp">28.10.2026</span></p>
+              </div>
+            </div>
+            <p data-dc-tpl="414" class="s-zd5zg"><span class="sc-interp">ООО «СтройРент» · stroyrent.ru</span></p>
+            
+              <div data-dc-tpl="416" class="s-sqq6un">
+                <p data-dc-tpl="417" class="s-q3les5">Кому</p>
+                <p data-dc-tpl="418" class="s-ig2vwu"><span class="sc-interp">ООО «Пример Строй»</span></p>
+                
+                
+              </div>
+            
+            <p data-dc-tpl="423" class="s-ioe1dh">Коммерческое предложение</p>
+            <p data-dc-tpl="424" class="s-1y6mcfg">на аренду строительного оборудования</p>
+            <p data-dc-tpl="426" class="s-g1l77r"><span class="sc-interp">Добрый день!</span></p>
+            <p data-dc-tpl="428" class="s-141xqwx"><span class="sc-interp">Направляем коммерческое предложение на аренду строительного оборудования. Всё оборудование проходит регламентное обслуживание перед выдачей и передаётся с полным пакетом документов. Доставка на объект по Санкт-Петербургу и Ленинградской области — от 2 часов.</span></p>
+            
+              <table data-dc-tpl="430" class="s-135vb6o">
+                <thead data-dc-tpl="431"><tr data-dc-tpl="432">
+                  <th data-dc-tpl="434" colspan="1" class="s-1wc9ay4"><span class="sc-interp">№</span></th><th data-dc-tpl="434" colspan="2" class="s-1wc9ay4"><span class="sc-interp">Наименование</span></th><th data-dc-tpl="434" colspan="1" class="s-115opsf"><span class="sc-interp">Кол-во</span></th><th data-dc-tpl="434" colspan="1" class="s-115opsf"><span class="sc-interp">Срок</span></th><th data-dc-tpl="434" colspan="1" class="s-115opsf"><span class="sc-interp">Цена</span></th><th data-dc-tpl="434" colspan="1" class="s-115opsf"><span class="sc-interp">Сумма</span></th>
+                </tr></thead>
+                <tbody data-dc-tpl="435">
+                  
+                    <tr data-dc-tpl="437">
+                      <td data-dc-tpl="438" class="s-1v8skms"><span class="sc-interp">1</span></td>
+                      <td data-dc-tpl="440" class="s-1x0dc8a"><span data-dc-tpl="441" class="s-wyaf08"></span></td>
+                      <td data-dc-tpl="442" class="s-17ojp99"><p data-dc-tpl="443" class="s-16kgpua"><span class="sc-interp">Виброплита STARK DUR-⁠600D реверсивная, 510 кг, дизельная</span></p></td>
+                      <td data-dc-tpl="446" class="s-1upkecj"><span class="sc-interp">1 шт</span></td>
+                      <td data-dc-tpl="447" class="s-1upkecj"><span class="sc-interp">7 сут</span></td>
+                      <td data-dc-tpl="448" class="s-1upkecj"><span class="sc-interp">4 900 ₽/сутки</span></td>
+                      
+                      <td data-dc-tpl="451" class="s-1w4ilw"><span class="sc-interp">34 300 ₽</span></td>
+                    </tr>
+                  
+                    
+                  
+                    
+                  
+                  
+                    <tr data-dc-tpl="453"><td data-dc-tpl="454" colspan="7" class="s-j720nv">Услуги</td></tr>
+                    
+                      <tr data-dc-tpl="456">
+                        <td data-dc-tpl="457" class="s-11ordu6"><span class="sc-interp">4</span></td>
+                        <td data-dc-tpl="459" class="s-lm32p0"><span data-dc-tpl="460" class="s-yvwyh"></span></td>
+                        <td data-dc-tpl="461" colspan="4" class="s-o19jy9"><p data-dc-tpl="462" class="s-16kgpua"><span class="sc-interp">Доставка и вывоз оборудования</span></p></td>
+                        <td data-dc-tpl="465" class="s-16qe6xa"><span class="sc-interp">по запросу</span></td>
+                      </tr>
+                    
+                  
+                </tbody>
+              </table>
+            
+            <div data-dc-tpl="466" class="s-zfm8ze">
+              <p data-dc-tpl="467" class="s-aafskt">Итого: <span class="sc-interp">226 800 ₽</span></p>
+              <p data-dc-tpl="468" class="s-fz7cig"><span class="sc-interp">Без учёта НДС</span></p>
+              
+              <p data-dc-tpl="472" class="s-13bz5oe"><span class="sc-interp">Позиции и услуги «по запросу» в итог не входят — их стоимость сообщит менеджер.</span></p>
+            </div>
+            
+            <div data-dc-tpl="477" class="s-4unx8e">
+              <p data-dc-tpl="478" class="s-mn1hhg">С уважением,</p>
+              <p data-dc-tpl="480" class="s-z0uon7"><span class="sc-interp">Менеджер 1</span></p>
+              <p data-dc-tpl="481" class="s-gwdecg"><span class="sc-interp">Менеджер по аренде, ООО «СтройРент»</span></p>
+              
+            </div>
+            
+            <div data-dc-tpl="483" class="s-nftt7v">
+              <p data-dc-tpl="484" class="s-1g9aw7w">Реквизиты</p>
+              
+            <p>ООО «СтройРент» · Демонстрационный документ</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div data-dc-tpl="490" class="s-2c05oj">
+      <div data-dc-tpl="491" class="s-1srhdht">
+        <div data-dc-tpl="492" class="s-17dvaot">
+          <span data-dc-tpl="493" class="s-8wm14g"><span class="sc-interp">226 800 ₽</span></span>
+          <span data-dc-tpl="494" class="s-1rvcymj"><span class="sc-interp">без учёта НДС</span></span>
+        </div>
+        <div data-dc-tpl="495" class="s-1khx33n">
+          <button data-dc-tpl="496" type="button" class="kp-o s-1ngbbye" title="Сохранить КП в черновики"><svg data-dc-tpl="497" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path data-dc-tpl="498" d="M17.59 3.59c-.38-.38-.89-.59-1.42-.59H5a2 2 0 0 0-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V7.83c0-.53-.21-1.04-.59-1.41l-2.82-2.83zM12 19c-1.66 0-3-1.34-3-3s1.34-3 3-3 3 1.34 3 3-1.34 3-3 3zm1-10H7c-1.1 0-2-.9-2-2s.9-2 2-2h6c1.1 0 2 .9 2 2s-.9 2-2 2z"></path></svg><span class="sc-interp">В черновики</span></button>
+          <button data-dc-tpl="499" type="button" class="kp-o s-1ngbbye" title="Скачать КП в Word (.docx)"><svg data-dc-tpl="500" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path data-dc-tpl="501" d="M14.59 2.59c-.38-.38-.89-.59-1.42-.59H6c-1.1 0-2 .9-2 2v16c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8.83c0-.53-.21-1.04-.59-1.41l-4.82-4.83zM15 18H9c-.55 0-1-.45-1-1s.45-1 1-1h6c.55 0 1 .45 1 1s-.45 1-1 1zm0-4H9c-.55 0-1-.45-1-1s.45-1 1-1h6c.55 0 1 .45 1 1s-.45 1-1 1zm-2-6V3.5L18.5 9H14c-.55 0-1-.45-1-1z"></path></svg><span class="sc-interp">Word</span></button>
+          <button data-dc-tpl="502" type="button" class="kp-o s-1ngbbye" title="Скачать КП в PDF"><svg data-dc-tpl="503" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path data-dc-tpl="504" d="M20 2H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-8.5 7.5c0 .83-.67 1.5-1.5 1.5H9v1.25c0 .41-.34.75-.75.75s-.75-.34-.75-.75V8c0-.55.45-1 1-1H10c.83 0 1.5.67 1.5 1.5v1zm5 2c0 .83-.67 1.5-1.5 1.5h-2c-.28 0-.5-.22-.5-.5v-5c0-.28.22-.5.5-.5h2c.83 0 1.5.67 1.5 1.5v3zm4-3.75c0 .41-.34.75-.75.75H19v1h.75c.41 0 .75.34.75.75s-.34.75-.75.75H19v1.25c0 .41-.34.75-.75.75s-.75-.34-.75-.75V8c0-.55.45-1 1-1h1.25c.41 0 .75.34.75.75zM9 9.5h1v-1H9v1zM3 6c-.55 0-1 .45-1 1v13c0 1.1.9 2 2 2h13c.55 0 1-.45 1-1s-.45-1-1-1H5c-.55 0-1-.45-1-1V7c0-.55-.45-1-1-1zm11 5.5h1v-3h-1v3z"></path></svg><span class="sc-interp">PDF</span></button>
+          <button data-dc-tpl="505" type="button" class="kp-o s-1ngbbye" title="Отправить файл КП в MAX"><svg data-dc-tpl="506" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path data-dc-tpl="507" d="M12 2C6.48 2 2 6.03 2 11c0 2.62 1.25 4.98 3.24 6.62L4.5 21.5c-.09.47.4.83.82.6l3.66-1.98c.96.25 1.97.38 3.02.38 5.52 0 10-4.03 10-9S17.52 2 12 2z"></path></svg>В MAX</button>
+          <button data-dc-tpl="508" type="button" class="kp-r s-vkk7xg" title="Отправить файл КП на почту"><svg data-dc-tpl="509" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path data-dc-tpl="510" d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm-.4 4.25l-7.07 4.42c-.32.2-.74.2-1.06 0L4.4 8.25a.85.85 0 1 1 .9-1.44L12 11l6.7-4.19a.85.85 0 1 1 .9 1.44z"></path></svg>На почту</button>
+        </div>
+      </div>
+    </div>
+  </main></div>
+<dialog><button class="close" aria-label="Закрыть">×</button><div id="popup"></div></dialog><script src="quote-data.js"></script><script src="quote.js"></script><script src="picker.js"></script></body>
+</html>

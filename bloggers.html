@@ -1,0 +1,16 @@
+<!doctype html><html lang="ru" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; font-src 'self' file:; img-src 'self' file: data:; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>Блогеры · Демонстрация</title>
+<link rel="stylesheet" href="bloggers.css"><link rel="stylesheet" href="graphite.css"></head><body class="blog"><main>
+<div class="topline"><div class="eyebrow">ЭКОС · Аналитика интеграций</div></div>
+<h1>Блогеры: от запуска бота до сделки</h1>
+<p class="muted" id="range"></p><div class="kpis" id="totals"></div>
+<div class="bar"><button id="copy">Скопировать сводку</button><a class="button" href="#active">Клиенты в работе</a><a class="button" href="#all">Все заявки</a><a class="button" id="crm-link" href="period.html#crm">Общая CRM ↗</a></div>
+<p role="status" id="copy-status"></p><textarea id="copy-text" hidden readonly aria-label="Сводка"></textarea>
+<h2>ChatPlace и Битрикс по каждому блогеру</h2>
+<p class="muted">Выберите блогера, чтобы посмотреть заявки и рекомендации. Нажмите на заголовок столбца для сортировки.</p>
+<div class="table-wrap summary-scroll" tabindex="0" role="region" aria-label="Сводная таблица блогеров"><table id="bloggers"><thead><tr><th scope="col">Блогер / метка</th><th scope="col">Расход, ₽</th><th scope="col">Запуски<br><span class="header-source">(ChatPlace)</span></th><th scope="col">Контакты<br><span class="header-source">(ChatPlace)</span></th><th scope="col">Лидов попало<br>в CRM</th><th scope="col">В работе</th><th scope="col">Реальный<br>потенциал</th><th scope="col">Средние</th><th scope="col">Слабые</th><th scope="col">С существенными<br>ограничениями</th></tr></thead><tbody></tbody><tfoot></tfoot></table></div>
+<details><summary>Как посчитаны расходы</summary><p>Учитываются вышедшие размещения. Суммы сопоставлены с конкретными услугами и согласованной стоимостью в календаре. Будущие размещения исключены.</p><div class="table-wrap"><table><thead><tr><th>Блогер</th><th>Расход, ₽</th><th>Основание</th></tr></thead><tbody> </tbody></table></div></details>
+<section id="active"><h2>Клиенты в работе</h2><p class="muted">Потенциал зависит от запроса, бюджета и договорённости о следующем шаге. Стадия в CRM у этих клиентов одна.</p><div id="potential" class="kpis four"></div><div id="review"></div></section>
+<h2>Следующие контакты</h2><div id="follow-up"></div>
+<section id="all"><h2>Все заявки с метками</h2><div id="requests"></div></section>
+<section id="unknown"><h2>Telegram без установленного блогера</h2><div></div></section>
+</main><script src="sample.js"></script><script src="bloggers.js"></script></body></html>

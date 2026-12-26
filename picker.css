@@ -1,0 +1,33 @@
+.picker,.choices{
+ --paper:#222528;--ink:#f4f6f5;--edge:#45494b;--active:#caff38;--tint:#343c29;--hover:#303437;
+ font:450 14px/1.35 Onest,sans-serif;color:var(--ink);box-sizing:border-box
+}
+.picker{
+ display:inline-flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;
+ background:var(--paper);border:1px solid var(--edge);border-radius:50px;padding:10px 16px;white-space:nowrap
+}
+.picker.compact{padding:7px 13px;font-size:13px}
+.picker.compact+svg{display:none}
+.picker::after{
+ content:'';box-sizing:border-box;width:8px;height:8px;border:solid currentColor;border-width:0 1.6px 1.6px 0;
+ transform:translateY(-2px) rotate(45deg);flex:none;margin-inline:2px
+}
+.picker[aria-expanded=true]::after{transform:translateY(2px) rotate(225deg);color:var(--active)}
+.picker:is(:focus-visible,[aria-expanded=true]){border-color:var(--active);outline:none}
+@media (hover: hover) and (pointer: fine) { .picker:hover{border-color:var(--active);outline:none} }
+.picker:disabled{opacity:.62;cursor:default;border-color:var(--edge)}
+.choices{
+ position:fixed;z-index:110;min-width:166px;max-width:calc(100vw - 16px);padding:5px;border-radius:16px;
+ background:var(--paper);border:1px solid var(--edge);box-shadow:0 10px 30px #0003;overflow:auto;overscroll-behavior:contain
+}
+.choices[hidden],select[hidden]{display:none!important}
+.choices [role=option]{
+ display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;
+ border-radius:11px;padding:10px 12px;white-space:nowrap
+}
+.choices [aria-selected=true]{color:var(--active);background:var(--tint)}
+.choices [aria-selected=true]::after{content:'';width:5px;height:10px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-1px) rotate(45deg);margin-right:3px}
+@media (hover: hover) and (pointer: fine) { .choices [role=option]:hover{background:var(--hover)} }
+.choices .cursor{outline:1px solid var(--active);outline-offset:-1px}
+@media(max-width:700px){.picker{font-size:13px;padding:9px 14px}.assign label{margin-right:4px}}
+@media(max-width:400px){.assign label{flex-basis:100%}}

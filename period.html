@@ -1,0 +1,31 @@
+<!doctype html><html lang="ru" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; font-src 'self' file:; img-src 'self' file: data:; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>CRM · Демонстрация</title>
+<link rel="stylesheet" href="period.css"><link rel="stylesheet" href="graphite.css"></head><body>
+<div class="viz-root">
+<div class="wrap">
+  <div class="view" id="v-analytics">
+  <div class="eyebrow">ЖК ЭКОС · период</div>
+  <h1>Каналы, воронка и цена этапов</h1>
+  <div id="a-per-slot"><div class="per" id="per">
+    <button class="tab" data-p="today">Сегодня</button><button class="tab" data-p="yesterday">Вчера</button><button class="tab" data-p="week">Неделя</button><button class="tab" data-p="month">Этот месяц</button><span class="pop"><button class="tab" data-p="mon" id="mbtn" aria-haspopup="dialog"><span>Месяц</span><svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button><div class="cal mp" id="mp" role="dialog" aria-label="Выбор месяца" hidden></div></span><button class="tab" data-p="all">Весь период</button><button class="tab" data-p="custom">Свой период</button>
+    <span class="dates" id="dates"><button class="rng" id="rng" aria-label="Календарь" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span></span></button><div class="cal" id="cal" role="dialog" aria-label="Выбор периода" hidden></div></span>
+  </div></div>
+  <div class="sub" id="period"></div>
+<div id="a-data"></div></div>  <div class="view" id="v-crm" hidden>
+    <div class="eyebrow" id="c-project-label">ЖК ЭКОС · CRM</div>
+    <div class="crm-heading"><h1 id="c-h1">Лиды за сегодня</h1></div>
+    <div id="c-per-slot"></div>
+    <section class="ctbl"><div class="card">
+      <div class="cflt" id="c-flt" role="dialog" hidden></div>
+      <div class="rkpop" id="rk-pop" role="tooltip" hidden></div>
+      <div class="tbl"><table class="crm" id="c-t"></table></div>
+      <div class="crm-note" id="c-note"></div>
+    </div></section>
+<section class="memo"><div class="card"><h2>Допустимая стоимость этапа воронки</h2><div id="prices"></div></div></section></div>
+
+<div class="view" id="v-sales" hidden><div class="eyebrow">ЖК ЭКОС · Продажи</div><h1>Контроль сделок</h1><div id="s-per-slot"></div><div id="s-data"></div></div>
+
+</div></div><dialog id="channel-list" aria-labelledby="channel-title" aria-describedby="channel-period">
+<div class="list-top"><div><h2 id="channel-title"></h2><p id="channel-period"></p></div>
+<button type="button" aria-label="Закрыть список" autofocus>×</button></div>
+<div class="list-body"></div></dialog>
+<script src="sample.js"></script><script src="period.js"></script></body></html>
