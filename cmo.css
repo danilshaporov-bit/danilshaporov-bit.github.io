@@ -196,3 +196,45 @@
   main .btn svg, main .try svg {width:1.25em;height:1.25em;flex:none}
   main .graph .switch button, main .viewer-bar .expand, main .pills button {min-height:44px}
 }
+
+#menu .menu-telegram {display:none}
+@media (max-width:640px) {
+  html.phone-menu-open {overflow:hidden}
+  header.wrap::before {
+    content:"";position:absolute;top:100%;left:calc(-1 * var(--gutter));width:100vw;
+    height:100vh;background:rgb(0 0 0 / 65%);opacity:0;pointer-events:none;
+    visibility:hidden;
+  }
+  .phone-menu-open header.wrap::before {opacity:1;pointer-events:auto;visibility:visible}
+  #menu {
+    display:flex;flex-direction:column;align-items:stretch;gap:0;
+    top:100%;left:calc(-1 * var(--gutter));width:100vw;max-height:calc(100vh - 100%);
+    max-height:calc(100dvh - 100%);overflow-y:auto;overscroll-behavior:contain;
+    background:var(--bg);border:none;border-radius:0 0 22px 22px;box-shadow:none;
+    padding:4px var(--gutter) max(24px,env(safe-area-inset-bottom));
+    transform:translateY(-10px);opacity:0;visibility:hidden;pointer-events:none;
+  }
+  #menu.open {transform:none;opacity:1;visibility:visible;pointer-events:auto}
+  #menu a {flex:none}
+  #menu a:not(.menu-telegram) {
+    display:flex;align-items:center;min-height:56px;padding:12px 0;
+    border-top:1px solid var(--line);font-size:clamp(20px,5.4vw,24px);
+    line-height:1.25;letter-spacing:-.03em;color:var(--fg)
+  }
+  #menu a:not(.menu-telegram):is(:active,:focus-visible) {color:var(--hot)}
+  #menu .menu-telegram {display:flex;justify-content:space-between;width:100%;min-height:55px;
+    margin-top:14px;padding:14px 22px;font-size:16px;gap:10px;color:#101403}
+  .burger svg {display:none}
+  .burger::before,.burger::after {
+    content:"";grid-area:1/1;width:18px;height:2px;border-radius:2px;
+    background:currentColor;transform:translateY(-4px)
+  }
+  .burger::after {transform:translateY(4px)}
+  .burger[aria-expanded=true]::before {transform:rotate(45deg)}
+  .burger[aria-expanded=true]::after {transform:rotate(-45deg)}
+}
+@media (max-width:640px) and (prefers-reduced-motion:no-preference) {
+  header.wrap::before,#menu {transition:opacity .2s,transform .24s cubic-bezier(.2,.7,.25,1),visibility 0s .24s}
+  .phone-menu-open header.wrap::before,#menu.open {transition-delay:0s}
+  .burger::before,.burger::after {transition:transform .22s ease}
+}

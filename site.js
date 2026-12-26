@@ -6,7 +6,20 @@ const money = n => fmt(n, 2) + ' ₽';
 const menu = one('#menu');
 const burger = one('.burger');
 
+const phoneMenu = matchMedia('(max-width:640px)');
+const telegramLink = document.createElement('a');
+telegramLink.className = 'btn primary menu-telegram';
+telegramLink.href = 'https://t.me/becknam07';
+telegramLink.target = '_blank';
+telegramLink.rel = 'noopener noreferrer';
+telegramLink.textContent = 'Написать в Telegram';
+telegramLink.append(one('header .outline svg').cloneNode(true));
+menu.append(telegramLink);
+
 function setMenu(open) {
+  if (open === menu.classList.contains('open')) return;
+  document.documentElement.classList.toggle('phone-menu-open', open && phoneMenu.matches);
+  burger.setAttribute('aria-label', open ? 'Закрыть меню' : 'Меню');
   menu.classList.toggle('open', open);
   burger.setAttribute('aria-expanded', open);
   burger.querySelector('use').setAttribute('href', open ? '#close' : '#bars');
@@ -14,7 +27,7 @@ function setMenu(open) {
 }
 burger.onclick = () => setMenu(!menu.classList.contains('open'));
 document.addEventListener('click', event => {
-  if (!burger.contains(event.target)) setMenu(false);
+  if (!burger.contains(event.target) && (!menu.contains(event.target) || event.target.closest('a'))) setMenu(false);
 });
 document.addEventListener('focusin', event => {
   if (!menu.contains(event.target) && !burger.contains(event.target)) setMenu(false);
@@ -25,6 +38,8 @@ document.addEventListener('keydown', event => {
     burger.focus();
   }
 });
+phoneMenu.addEventListener('change',()=>setMenu(false));
+window.addEventListener('pageshow',()=>setMenu(false));
 matchMedia('(max-width:920px)').addEventListener('change',()=>setMenu(false));
 const chooser=one('.choose');
 function toggleTools(open){
